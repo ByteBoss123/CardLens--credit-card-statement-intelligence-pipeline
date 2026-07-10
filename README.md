@@ -134,13 +134,4 @@ pytest tests/ -v
 
 ---
 
-## JD alignment (JPMorgan Chase — Data Science Senior Associate)
 
-| JD requirement | CardLens implementation |
-|----------------|------------------------|
-| Responsibly apply foundation models and GenAI | System prompt guardrails; safety eval dimension; human-review flags |
-| LLM evaluation: quality, cost, latency | 4-dimension judge rubric; per-query cost tracking; latency percentiles |
-| RAG / extraction from unstructured text | Query-type routing → context retrieval → Claude response |
-| XGBoost / ML modeling | Trained classifier with 5-fold CV, ROC-AUC, AP metrics |
-| Credit card P&L signals | Fraud exposure, limit utilization, velocity anomalies |
-| Communicate findings to stakeholders | Streamlit dashboard; natural language Q&A interface |
