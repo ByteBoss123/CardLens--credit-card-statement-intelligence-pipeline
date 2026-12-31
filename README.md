@@ -58,7 +58,7 @@ uvicorn api.main:app --reload
 streamlit run streamlit_app/app.py
 ```
 
-### Run tests
+### Run tests (no API key needed)
 ```bash
 pytest tests/ -v
 ```
@@ -120,7 +120,7 @@ Failure taxonomy (for responses scoring < 0.70 overall):
 
 ## Test coverage
 
-16 tests across four modules:
+19 tests in four groups:
 
 - `TestDataGeneration` (6) — schema, fraud ratio, feature correctness
 - `TestXGBoostModel` (7) — training, thresholds, batch scoring, high-risk merchant ordering
@@ -129,9 +129,9 @@ Failure taxonomy (for responses scoring < 0.70 overall):
 
 ```
 pytest tests/ -v
-# Expected: 16 passed
+# 19 passed
 ```
 
----
+## Limitations
 
-
+Transactions are synthetic, so the anomaly scores show that the pipeline works, not how well it would catch real fraud.

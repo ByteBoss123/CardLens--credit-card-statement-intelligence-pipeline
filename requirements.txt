@@ -1,0 +1,11 @@
+anthropic
+fastapi
+numpy
+pandas
+plotly
+pydantic
+pytest
+scikit-learn
+streamlit
+uvicorn
+xgboost
